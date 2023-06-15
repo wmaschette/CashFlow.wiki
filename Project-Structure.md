@@ -44,8 +44,4 @@ The use of Dependency Inversion in the Domain layer ensures that changes or upda
 
 The folder structure of the CashFlow project provides a clear and modular organization of the source code, facilitating maintenance and scalability of the application. Through this structure, responsibilities of different parts of the project can be separated, improving code readability and reusability.
 
-It's recommended that developers review and understand the current structure of the CashFlow project before contributing new features or making significant changes. This helps ensure consistency and efficient collaboration among team members.
-
-Additionally, the application's Domain layer follows the Dependency Inversion principle, which promotes loose coupling and modularity. This ensures that the Domain layer remains independent of concrete implementations, enabling flexibility, testability, and easier maintenance.
-
 If you have any questions about the project structure or need further information, please don't hesitate to contact the development team.
