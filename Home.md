@@ -2,11 +2,11 @@
 
 This is the official wiki of the CashFlow project, a personal financial control application developed as a project to test and showcase new development solutions.
 
-## Project's goal
+## Goal
 
 The main objective of CashFlow is to serve as a learning and experimentation environment where new technologies, frameworks, and methodologies can be explored. This personal project provides an opportunity to test different development approaches and solutions while improving technical skills.
 
-## Technologies Used
+## Technologies
 
 The CashFlow project utilizes the following technologies and tools:
 
@@ -27,7 +27,7 @@ Visual Studio Code is the IDE of choice for CashFlow project development, provid
 
 To ensure project quality, unit and integration tests are conducted. XUnit is used as the testing framework, allowing for efficient and reliable creation and execution of automated tests.
 
-## Packages Utilized
+## Packages
 
 - Dapper (v2.0.123)
 - Microsoft.AspNetCore.OpenApi (v7.0.5)
