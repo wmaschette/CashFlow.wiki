@@ -2,7 +2,7 @@
 
 This is the official wiki of the CashFlow project, a personal financial control application developed as a project to test and showcase new development solutions.
 
-## Project Objective
+## Project's goal
 
 The main objective of CashFlow is to serve as a learning and experimentation environment where new technologies, frameworks, and methodologies can be explored. This personal project provides an opportunity to test different development approaches and solutions while improving technical skills.
 
